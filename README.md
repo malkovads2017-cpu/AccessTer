@@ -71,3 +71,65 @@
 - **utils/** — вспомогательные функции и инструменты проверки данных.
 - **res/** — графические ресурсы, XML-разметка экранов, строки и стили.
 - **tests/** — тестирование функциональных возможностей приложения.
+
+
+PassControl-main/
+│
+├── app/
+│   ├── build.gradle.kts
+│   │
+│   └── src/
+│       ├── main/
+│       │   ├── AndroidManifest.xml
+│       │   │
+│       │   └── java/
+│       │       └── ru/
+│       │           └── practice/
+│       │               └── passcontrol/
+│       │                   ├── MainActivity.kt
+│       │                   │
+│       │                   ├── data/
+│       │                   │   ├── local/
+│       │                   │   │   ├── PassDatabase.kt
+│       │                   │   │   └── PassDao.kt
+│       │                   │   │
+│       │                   │   ├── model/
+│       │                   │   │   ├── PassEntity.kt
+│       │                   │   │   └── CheckLogEntity.kt
+│       │                   │   │
+│       │                   │   └── repository/
+│       │                   │       └── PassRepository.kt
+│       │                   │
+│       │                   └── domain/
+│       │                       ├── PassStatus.kt
+│       │                       ├── PassService.kt
+│       │                       └── PassValidator.kt
+│       │
+│       └── test/
+│           └── java/
+│               └── ru/
+│                   └── practice/
+│                       └── passcontrol/
+│                           └── PassValidatorTest.kt
+│
+├── docs/
+│   ├── architecture.md
+│   ├── data_model.md
+│   ├── defense_day6.md
+│   ├── developer_manual.md
+│   ├── diary.md
+│   ├── environment.md
+│   ├── interview_day2.md
+│   ├── nfr_check.md
+│   ├── questions_for_mentor.md
+│   ├── sequences.md
+│   ├── test_plan.md
+│   ├── tz.md
+│   ├── user_manual.md
+│   └── wbs_day3.md
+│
+├── .gitignore
+├── build.gradle.kts
+├── gradle.properties
+├── settings.gradle.kts
+└── README.md
